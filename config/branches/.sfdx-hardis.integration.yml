@@ -1,2 +1,4 @@
 mergeTargets:
   - uat
+targetUsername: test-igiyzrlce8hw@example.com
+instanceUrl: https://data-enterprise-38212-dev-ed.scratch.my.salesforce.com

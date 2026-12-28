@@ -2,3 +2,5 @@ mergeTargets:
   - main
 releaseVersioning: true
 releaseVersioningTagFormat: v{MAJ}.{MIN}.{PATCH}-{BRANCH}-rc{RC}
+targetUsername: test-igiyzrlce8hw@example.com
+instanceUrl: https://data-enterprise-38212-dev-ed.scratch.my.salesforce.com
